@@ -1,0 +1,51 @@
+{
+  "id": "f75df65a-cab6-40c6-b1ee-c8cff449ae4e",
+  "name": "DistriputionConsumption",
+  "publisher": "Thomas Mauser",
+  "version": "1.0.0.0",
+  "brief": "",
+  "description": "",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [
+    {
+      "id": "551d85cb-2152-4144-9464-a16791aff492",
+      "name": "COSMO Licensing",
+      "publisher": "Cosmo Consult",
+      "version": "2.7.237980.0"
+    },
+    {
+      "id": "63aa5c1b-6e26-4572-aa2d-8b333b3ff1a4",
+      "name": "COSMO Quality Assurance",
+      "publisher": "Cosmo Consult",
+      "version": "7.3.303876.0"
+    },
+    {
+      "id": "8d1e3cf2-7bc0-4390-8595-58c77542ed2f",
+      "name": "COSMO Webservice Connector",
+      "publisher": "Cosmo Consult",
+      "version": "20.2.9.0"
+    }
+  ],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "26.0.0.0",
+  "idRanges": [
+    {
+      "from": 50100,
+      "to": 50120
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "15.0",
+  "features": [
+    "NoImplicitWith"
+  ]
+}
