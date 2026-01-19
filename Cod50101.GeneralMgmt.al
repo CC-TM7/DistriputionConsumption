@@ -26,6 +26,7 @@ codeunit 50101 "General Mgmt."
     var
         Item: Record Item;
         ItemVar: Record "Item Variant";
+        ItemLedgerEntry: Record "Item Ledger Entry";
     begin
         if Rec.Description <> '' then exit;
         Item.Reset();
@@ -39,6 +40,12 @@ codeunit 50101 "General Mgmt."
                 Rec.Validate(Description, Item.Description);
                 Rec.Modify(true);
             end;
+        end;
+        ItemLedgerEntry.Reset();
+        ItemLedgerEntry.SetRange("Package No.", Rec."Package No.");
+        if ItemLedgerEntry.FindFirst() then begin
+            Rec.Validate("CCO Lot No.", ItemLedgerEntry."Lot No.");
+            Rec.Modify(true);
         end;
     end;
 

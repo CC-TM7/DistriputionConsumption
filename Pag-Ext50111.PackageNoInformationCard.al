@@ -12,6 +12,14 @@ pageextension 50111 "Package No. Information Card" extends "Package No. Informat
             {
                 ApplicationArea = All;
             }
+            field("CCO Lot No."; Rec."CCO Lot No.")
+            {
+                ApplicationArea = All;
+            }
+            field("CCO Sell to Customer"; Rec."CCO Sell to Customer")
+            {
+                ApplicationArea = All;
+            }
         }
     }
 }
